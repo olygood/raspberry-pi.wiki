@@ -1,6 +1,8 @@
 # RASPBERRY PI
 [raspiGif](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
 ![raspigif](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
+<img src="drawing.jpg" alt="Drawing" style="width: 200px;"/>
+
 ## Veille n°[26];
 ###  Définition :
 > un nano-ordinateur monocarte fourni nu et pouvant être connecté à un ensemble clavier/souris et un moniteur.
