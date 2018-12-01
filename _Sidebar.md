@@ -1,8 +1,8 @@
 ### Liens 
 ***
-### Système exploitation: 
+### Systèmes Exploitation: 
 [système d'exploitation](https://www.raspberrypi.org/downloads/)
 ***
-### tutos:
+### Les tutos:
 [Raspbian France](https://raspbian-france.fr/quels-accessoires-raspberry-pi-raspbian/)
 ***
