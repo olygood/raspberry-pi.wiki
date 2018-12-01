@@ -1,6 +1,65 @@
-# raspberry pi
-## description
-### info
+# RASPBERRY PI
+## Veille n°[26];
+###  Définition :
 > un nano-ordinateur monocarte fourni nu et pouvant être connecté à un ensemble clavier/souris et un moniteur.
-
-
+## Pourquoi le nom Raspberry Pi ?
+> Construit par plusieurs administrateurs  de la fondation. La partie “Raspberry”(Framboise)
+se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
+La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform. Langage qui est recommandé pour l’apprentissage et le développement.
+mais aujourd’hui vous disposez d’une panoplie de langages.
+## Amélioiorations (8)
+* **Model 1**
+  * a
+  * 1a+
+  * 1B
+  * 1B+
+* **modèle 2**
+  * B 
+* **modèle3**
+  * A+
+  * 3B
+  * 3B+ 
+#### Le Raspberry Pi 3 B + et c'est avantage :
+ >> est donc un très bon appareil pour son prix extrêmement faible de 35 $. Il peut parfaitement faire office d’ordinateur  
+ de bureau avec des fonctionnalités fiables malgré ses quelques limitations. Et même si cette évolution du Pi 3 B+ ne 
+ constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement d’une machine déjà 
+ excellente au niveau qualité/prix.
+## Architecture
+![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi3.png)
+## Concept : 
+> Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
+de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
+![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
+## architecture ARM
+>il se distingue en utilisant un autre jeu d’instruction machine(ISA, instruction Set Architecture) l’architecture ARM.
+## autre architecture : 
+> En revanche puisque le Raspberry pi se base sur un jeu d’instruction machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
+(jeu d’instruction)Machine réduite RISC
+La faible consommation électrique des circuits ARM leur donne un net avantage grâce à une alimentation de 5v, alimenté par Micro USB.
+> Détails :
+pas de radiateur, car la consommation du circuit rend ce genre de dissipateur de chaleur inutile
+même dans les périodes de forte charge du processeur.
+Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
+linux, symbole même du logiciel libre.
+## Le GPIO qu’est ce que c’est ?
+> Définition du GPIO :  Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
+Le GPIO : A quoi ça sert ?
+L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Les broches permettent ainsi au Raspberry-Pi d’avoir un accès au « monde extérieur ». Notamment en agissant en sortie depuis des LED, des afficheurs LCD, des capteurs, ou encore lire l’état d’un interrupteur (on/off).
+## GPIO
+![structure gpio](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/gpio.png)
+##  GPIO Définition :
+> Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
+## exemple de test led : 
+![clignote led avec borad](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/testLedBord.jpg)
+ ##  Sécurité : 
+> Tout d’abord les GPIO du raspberry pi travaillent en 3.3v et la carte dispose à la fois de sources  3.3v et de 5v. Les GPIO ne sont pas protégés contre les surtensions.
+Ensuite, il ne faut pas tirer trop de courant des GPIO. Le maximum autorisé est de l’ordre de 16mA. Il faudra protéger les GPIO avec des résistances pour ne pas tirer plus de courant. En particulier il ne faudra pas court-circuiter les GPIO sur la masse.
+le port GPIO propose sur sa broche 2 une tension de 5 v qui provient directement du port d’alimentation micro-usb mais la logique du circuit fonctionne en 3.3 V(broche 1)
+autrement dit les composant de la platine sont prévu pour fonctionner en 3,3v pas en 5v
+## Installation : 
+> installation 
+1. télécharger  une version linux raspbian .zip  // https://www.raspberrypi.org/downloads/
+2. décompresser sur votre disque dur.
+   * ca devient un  .img donc une image.
+3. insérer la micro sd dans un lecteur de carte  
+4. ensuite avec le logiciel "win32 disk imager" donnez le chemin du .img clicquez sur écrire 
