@@ -1,5 +1,6 @@
 # RASPBERRY PI
-<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
+![razzzz](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
+
 ***
 ## Veille n°[26];
 ###  Définition :
@@ -65,3 +66,4 @@ autrement dit les composant de la platine sont prévu pour fonctionner en 3,3v p
    * ca devient un  .img donc une image.
 3. insérer la micro sd dans un lecteur de carte  
 4. ensuite avec le logiciel "win32 disk imager" donnez le chemin du .img clicquez sur écrire 
+<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
