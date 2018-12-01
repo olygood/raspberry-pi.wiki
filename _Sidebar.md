@@ -1,7 +1,6 @@
-## système exploitattion : 
+### Système exploitattion : 
 [système d'exploitation](https://www.raspberrypi.org/downloads/)
-
 ***
-
-## tuto :
+### tuto :
 [Raspbian France](https://raspbian-france.fr/quels-accessoires-raspberry-pi-raspbian/)
+***
