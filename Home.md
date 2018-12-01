@@ -1,7 +1,7 @@
 # RASPBERRY PI
 [raspiGif](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
 ![raspigif](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
-<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" alt="Drawing" style="width: 200px;"/>
+<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" alt="raspigir" style="width: 50px" "heigth:50px"/>
 
 ## Veille n°[26];
 ###  Définition :
