@@ -1,5 +1,5 @@
 # RASPBERRY PI
-![razzzz](<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" height="50" width="50">)
+![razzzz]()
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50">
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" height="24" width="48">
 ***
