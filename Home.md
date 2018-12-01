@@ -1,5 +1,6 @@
 # RASPBERRY PI
 ![razzzz](https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif)
+![razzzedd](<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">)
 
 ***
 ## Veille n°[26];
