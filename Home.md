@@ -33,6 +33,8 @@ mais aujourd’hui vous disposez d’une panoplie de langages.
 > - sortie video dsi : (Display Serial Interface).C'est le format utilisé par les écrans plats des tablettes 
 > et smartphone.Ils sont en général utisés pour créer des systéme embarqué compact par les ingénieurs
 > on peut ajouter un afficheur DSI en ainsérant un cable en nappe.
+> - L’ interface CSI ( Camera Serial Interface ) Il définit une interface entre une caméra et un processeur hôte.
+> port CSI destiné à accueillir le câble en nappe d’une caméra.
 ## Concept : 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
