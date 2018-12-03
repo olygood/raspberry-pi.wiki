@@ -60,6 +60,10 @@ L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Le
 > Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
 ## exemple de test led : 
 ![clignote led avec borad](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/testLedBord.jpg)
+## Sortie GPIO: faire clignoter une Led
+> les interfaces pourt interagir avec le GPIO : 
+> - python (IDLE)
+> - Geany programmer's Editor
  ##  Sécurité : 
 > Tout d’abord les GPIO du raspberry pi travaillent en 3.3v et la carte dispose à la fois de sources  3.3v et de 5v. Les GPIO ne sont pas protégés contre les surtensions.
 Ensuite, il ne faut pas tirer trop de courant des GPIO. Le maximum autorisé est de l’ordre de 16mA. Il faudra protéger les GPIO avec des résistances pour ne pas tirer plus de courant. En particulier il ne faudra pas court-circuiter les GPIO sur la masse.
