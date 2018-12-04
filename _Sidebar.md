@@ -1,7 +1,7 @@
 ### Liens 
 ***
 ### images:
-[55 projets ](https://www.tomshardware.fr/2018/08/10/diapo-55-projets-geniaux-crees-avec-un-raspberry-pi/?diaporama=true)
+[55 projets ](https://www.tomshardware.fr/2018/08/10/diapo-55-projets-geniaux-crees-avec-un-raspberry-pi/13/)
 ***
 ### Systèmes Exploitation: 
 [raspberrypi.org](https://www.raspberrypi.org/downloads/)
