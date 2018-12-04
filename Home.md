@@ -67,6 +67,9 @@ L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Le
 > les interfaces pour interagir avec le GPIO : 
 > - python (IDLE)
 > - Geany programmer's Editor
+![BreadBoard](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/breadbordrb.jpg)
+> - La planche de montage expérimental (appelé en anglais breadboard et platine Labdec en France) est un outil essentiel pour l'électronique. Ce dispositif permet de réaliser le prototype d'un circuit électronique et de le tester. L'avantage de ce système est d'être totalement réutilisable, car il ne nécessite pas de soudure.
+![breadbordshema](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/breadboard1.png)
  ##  Sécurité : 
 > Tout d’abord les GPIO du raspberry pi travaillent en 3.3v et la carte dispose à la fois de sources  3.3v et de 5v. Les GPIO ne sont pas protégés contre les surtensions.
 Ensuite, il ne faut pas tirer trop de courant des GPIO. Le maximum autorisé est de l’ordre de 16mA. Il faudra protéger les GPIO avec des résistances pour ne pas tirer plus de courant. En particulier il ne faudra pas court-circuiter les GPIO sur la masse.
