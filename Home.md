@@ -10,7 +10,7 @@
 > Construit par plusieurs administrateurs  de la fondation. La partie “Raspberry”(Framboise)
 se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
 La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform. Langage qui est recommandé pour l’apprentissage et le développement.
-mais aujourd’hui vous disposez d’une panoplie de langages.
+Mais aujourd’hui vous disposez d’une panoplie de langages.
 ## Amélioiorations (8)
 * **Model 1**
   * a
@@ -30,19 +30,19 @@ mais aujourd’hui vous disposez d’une panoplie de langages.
  excellente au niveau qualité/prix.
 ## Architecture
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi3.png)
-> - sortie video dsi : (Display Serial Interface).C'est le format utilisé par les écrans plats des tablettes 
-> et smartphone.Ils sont en général utisés pour créer des systéme embarqué compact par les ingénieurs
-> on peut ajouter un afficheur DSI en ainsérant un cable en nappe.
-> - L’ interface CSI ( Camera Serial Interface ) Il définit une interface entre une caméra et un processeur hôte.
+> - sortie video dsi : (Display Serial Interface).C'est le format utilisé par les écrans plats des tablettes. 
+> et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
+> on peut ajouter un afficheur DSI en insérant un câble en nappe.
+> - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
 ## Concept : 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## architecture ARM
->il se distingue en utilisant un autre jeu d’instruction machine(ISA, instruction Set Architecture) l’architecture ARM.
+>il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instruction Set Architecture) l’architecture ARM.
 ## autre architecture : 
-> En revanche puisque le Raspberry pi se base sur un jeu d’instruction machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
+> En revanche puisque le Raspberry pi se base sur un jeu d’instruction-machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
 (jeu d’instruction)Machine réduite RISC
 La faible consommation électrique des circuits ARM leur donne un net avantage grâce à une alimentation de 5v, alimenté par Micro USB.
 > Détails :
@@ -52,7 +52,7 @@ Le raspberry pi a été conçu dès le départ pour faire fonctionner un systèm
 linux, symbole même du logiciel libre.
 ## Le GPIO qu’est ce que c’est ?
 > Définition du GPIO :  Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
-Le GPIO : A quoi ça sert ?
+Le GPIO : à quoi ça sert ?
 L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Les broches permettent ainsi au Raspberry-Pi d’avoir un accès au « monde extérieur ». Notamment en agissant en sortie depuis des LED, des afficheurs LCD, des capteurs, ou encore lire l’état d’un interrupteur (on/off).
 ## GPIO
 ![structure gpio](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/gpio.png)
@@ -61,20 +61,21 @@ L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Le
 ## exemple de test led : 
 ![clignote led avec borad](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/testLedBord.jpg)
 ## Sortie GPIO: faire clignoter une Led
-> les interfaces pourt interagir avec le GPIO : 
+> les interfaces pour interagir avec le GPIO : 
 > - python (IDLE)
 > - Geany programmer's Editor
  ##  Sécurité : 
 > Tout d’abord les GPIO du raspberry pi travaillent en 3.3v et la carte dispose à la fois de sources  3.3v et de 5v. Les GPIO ne sont pas protégés contre les surtensions.
 Ensuite, il ne faut pas tirer trop de courant des GPIO. Le maximum autorisé est de l’ordre de 16mA. Il faudra protéger les GPIO avec des résistances pour ne pas tirer plus de courant. En particulier il ne faudra pas court-circuiter les GPIO sur la masse.
 le port GPIO propose sur sa broche 2 une tension de 5 v qui provient directement du port d’alimentation micro-usb mais la logique du circuit fonctionne en 3.3 V(broche 1)
-autrement dit les composant de la platine sont prévu pour fonctionner en 3,3v pas en 5v
+autrement dit les composants de la platine sont prévus pour fonctionner en 3,3v pas en 5v
 ## Installation : 
 > installation 
 1. télécharger  une version linux raspbian .zip  // https://www.raspberrypi.org/downloads/
 2. décompresser sur votre disque dur.
-   * ca devient un  .img donc une image.
+   * ça devient un  .img donc une image.
 3. insérer la micro sd dans un lecteur de carte  
 4. ensuite avec le logiciel "win32 disk imager" donnez le chemin du .img clicquez sur écrire 
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
 ## suivant
+
