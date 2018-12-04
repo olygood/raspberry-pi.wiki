@@ -35,6 +35,7 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 > on peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
+![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
 ## Concept : 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
