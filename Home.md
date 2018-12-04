@@ -34,9 +34,12 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > on peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
+### DSI:
+![connecteur DSI](https://www.tomshardware.fr/2018/08/10/diapo-55-projets-geniaux-crees-avec-un-raspberry-pi/13/)
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
+### CSI : 
 ![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
-## Concept : 
+## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
