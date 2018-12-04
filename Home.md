@@ -35,7 +35,7 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 > on peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
 ### DSI:
-![connecteur DSI](https://www.tomshardware.fr/2018/08/10/diapo-55-projets-geniaux-crees-avec-un-raspberry-pi/13/)
+![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
 ### CSI : 
 ![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
