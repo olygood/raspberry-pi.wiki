@@ -56,6 +56,8 @@ pas de radiateur, car la consommation du circuit rend ce genre de dissipateur de
 même dans les périodes de forte charge du processeur.
 Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
 linux, symbole même du logiciel libre.
+### système exploitation.
+https://www.raspberrypi.org/downloads/
 ##  GPIO Définition :
 > Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
 ## Le GPIO qu’est ce que c’est ?
