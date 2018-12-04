@@ -50,14 +50,15 @@ pas de radiateur, car la consommation du circuit rend ce genre de dissipateur de
 même dans les périodes de forte charge du processeur.
 Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
 linux, symbole même du logiciel libre.
+##  GPIO Définition :
+> Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
 ## Le GPIO qu’est ce que c’est ?
-> Définition du GPIO :  Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
+> Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
 Le GPIO : à quoi ça sert ?
 L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Les broches permettent ainsi au Raspberry-Pi d’avoir un accès au « monde extérieur ». Notamment en agissant en sortie depuis des LED, des afficheurs LCD, des capteurs, ou encore lire l’état d’un interrupteur (on/off).
 ## GPIO
 ![structure gpio](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/gpio.png)
-##  GPIO Définition :
-> Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
+
 ## exemple de test led : 
 ![clignote led avec borad](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/testLedBord.jpg)
 ## Sortie GPIO: faire clignoter une Led
