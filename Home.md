@@ -40,7 +40,9 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## architecture ARM
->il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instruction Set Architecture) l’architecture ARM.
+> l'arcitecture ARM à été inventée à la fin des années 1980 par la société Acorn Computers.
+> Elle est répandue dans l'univers des appareils nomades:de nombreux modèles de smartphones fonctionnent avec un processeur ARM.  
+> il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instruction Set Architecture) nommé ARM.
 ## autre architecture : 
 > En revanche puisque le Raspberry pi se base sur un jeu d’instruction-machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
 (jeu d’instruction)Machine réduite RISC
