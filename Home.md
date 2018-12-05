@@ -38,7 +38,7 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
 ### CSI : 
-![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg){: height="36px" width="36px"}
+![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg){ height="36px" width="36px"}
 ## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
