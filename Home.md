@@ -34,7 +34,9 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > on peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
+### port GPIO permet d'interagir avec le monde réel,utilisé pour la domotique pour les cartes Arduino
 ### DSI:
+#### Connecteur DSI pour écran LCD embarqué
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
 ### CSI : 
@@ -94,6 +96,10 @@ autrement dit les composants de la platine sont prévus pour fonctionner en 3,3v
    * ça devient un  .img donc une image.
 3. insérer la micro sd dans un lecteur de carte  
 4. ensuite avec le logiciel "win32 disk imager" donnez le chemin du .img clicquez sur écrire 
+#### Systeme d'exploitation
+> - le Rasberry pi est livré sans système ou programme intégré.
+> - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
+> plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
 ## suivant
 
