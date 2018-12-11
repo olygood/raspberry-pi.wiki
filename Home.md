@@ -37,7 +37,7 @@
 (pour le son) pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
 prise, car elle ne délivre pas de puissance c'est juste un signal.  
 (pour la vidéo) pour alimenter une ancienne TV analogique.   
-- le micro contrôleur et le Gpu ce dernier qui est chargé de l’affichage graphique affiche du 1080p.  
+- le micro processeur et le Gpu ce dernier qui est chargé de l’affichage graphique affiche du 1080p.  
 - le composant qui est chargé de gérer les ports USB et le port Ethernet
 - gpio 40 broches qui vont nous permettent de connecter vers l’extérieur des actionneurs, des relais ,des LED, et de 
 recevoir des informations des boutons poussoirs des interrupteurs.
