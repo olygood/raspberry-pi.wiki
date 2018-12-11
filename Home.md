@@ -29,9 +29,15 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
  constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement d’une machine déjà 
  excellente au niveau qualité/prix.
 ## connectiques (suite)
-> la prise jack 3.5 le son des enceintes emplifier (pas d'écouteur) puisque elle ne délivre pas de puissance c'est juste un signal.on va recupérer la video analogique pour alimenté une encienne TV.
-> usb 4 prises pour connecter clavier,souris,clé usb,dique dur extèrene
+>  4 prises usb pour connecter clavier, souris, clés usb,diques dur extèrenes
 > port ethernet 10/100 pour ce racorder au reseau 
+> **la prise jack 3.5**
+> on va pouvoir récupérer le signal pour : 
+> (pour le son) pour alimenter des enceintes emplifier. 
+> (pas d'écouteur) des ecouteurs ne fonctionnerons pas sur cette prise car elle ne délivre pas de puissance c'est juste un signal.
+> (pour la video) analogique pour alimenter une encienne TV.
+
+
 > le micro controleur et le Gpu qui est charger de l'affichage graphique on affiche du 1080p
 > le composant qui est charger de gérer les ports USB et le port ethernet
 > gpio 40 broches qui vont nous permettes de connecter des à l'extérieur des actionneurs, des relais ,des leds, et de recevoir des informations des boutons poussoirs des interrupteurs.
