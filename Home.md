@@ -44,6 +44,7 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 - derrière la mémoire système de 1.2ghz
 
 ## Architecture
+> Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
