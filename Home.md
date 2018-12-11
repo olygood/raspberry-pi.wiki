@@ -52,7 +52,8 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 ## DSI: Connecteur DSI pour écran LCD embarqué
 > Exemple:  
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
-### CSI : Port CSI destiné à accueillir le câble en nappe d’une caméra 5 millions de pixels.
+## CSI : Port CSI destiné à accueillir le câble en nappe d’une caméra 5 millions de pixels.
+> Exemple:
 ![câble CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
 ## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
