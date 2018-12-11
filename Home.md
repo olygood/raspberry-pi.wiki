@@ -23,9 +23,11 @@
   * A+
   * 3B
   * 3B+ 
-#### Le Raspberry Pi 3 B + et c'est avantage 👍 
-> est donc un très bon appareil pour son prix extrêmement faible de 35 $. Il peut parfaitement faire office d’ordinateur  
-  de bureau avec des fonctionnalités fiables malgré ses quelques limitations. Et même si cette évolution du Pi 3 B+ ne 
+#### Le Raspberry Pi 3 B + et c'est avantage 
+> est donc un très bon appareil pour son prix extrêmement faible de 35 $.
+  Il peut parfaitement faire office d’ordinateur  
+  de bureau avec des fonctionnalités fiables malgré ses quelques limitations.
+  Et même si cette évolution du Pi 3 B+ ne 
   constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement d’une machine déjà 
   excellente au niveau qualité/prix.
 ## connectiques
