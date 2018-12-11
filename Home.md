@@ -100,6 +100,29 @@ autrement dit les composants de la platine sont prévus pour fonctionner en 3,3v
 > - le Rasberry pi est livré sans système ou programme intégré.
 > - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
 > plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
+> alimentattion 5v comme les chargeur de smartphone à condition que l'alimentation délivre  au minimum 2a (a=ampere).
+> juste dèrière cette prise c'est l'alimentation en découpage qui va fournir les différentes tension pour le coeur du micro processeur et pur les différents éléments de la carte
+## connectiques (suite)
+> la prise jack 3.5 le son des enceintes emplifier (pas d'écouteur) puisque elle ne délivre pas de puissance c'est juste un signal.on va recupérer la video analogique pour alimenté une encienne TV.
+> usb 4 prises pour connecter clavier,souris,clé usb,dique dur extèrene
+> port ethernet 10/100 pour ce racorder au reseau 
+> le micro controleur et le Gpu qui est charger de l'affichage graphique on affiche du 1080p
+> le composant qui est charger de gérer les ports USB et le port ethernet
+> gpio 40 broches qui vont nous permettes de connecter des à l'extérieur des actionneurs, des relais ,des leds, et de recevoir des informations des boutons poussoirs des interrupteurs.
+> derriere la mémoir système de 1.2ghz
+### systéme d'exploitation
+> sur le raspberry il n' y a pas de bios mais il y a un système d'exploitation (OS opérating system) il est distiné à gérer les ressources du raspberry pi, mémoire,stockage,la puissance de calcules de calcules du processeur.
+> la fondation raspberry pi à choisi DEBIAN pour annimé le rasberry pi et ce DEBIAN à été recompilé pour le rasberry sous le nom de RASPBIAN.
+> DEBIAN est très connu puisque c'est la base de Ubuntu et il faut savoir que DEBIAN est le système d'exploitation qui équipe tout les ordinateurs de la station spaciale ISS.  
+> il n'y a pas d'instalation comme sur un PC il s'agit s'implement de copier le système d'exploitation sur une carte SD et de faire demarrer le rasberry pi sur la carte SD.
+### installation du système d'exploitation
+>- download un système d'exploitation 
+>- ce n'est pas possible de copier directement le l'image sur la carte SD,comme c'est une image binaire il vous faudra un utilitaire W32 Disk Imager
+>- win32 Disk Imager 
+>- les créateurs du raspberry pi on décidé d'iclure python dans la version Rasbian et ce language python est accèssible via une interface qui s'appelle idle python 2 et Python 3.
+### encore GPIO
+> pour les gens qui on des besoins de commande externe c'et la partie la plus importante puisque c'est l'ouverture du raspberry pi sur le monde extérieur 
+>- details il y a un certains nombre de broches d'alimentation qui sont marqué alim 5v alim 3V ainsi que des masses qui sont répartit tout au long de ce GPIO,toutes les autres broches du GPIO sont utilisable comme entrée sortie même si elles ont une appelation spécial,elles sont utilisé soit pour faire du bus série,du bus spi,bus i2c, elles pouront etre utilisé pour fair de l'entrée sortie si on en a besoin seul 2 broches sont a l'eqaurt,
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
 ## suivant
 
