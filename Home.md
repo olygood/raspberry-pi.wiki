@@ -31,8 +31,8 @@
   d’une machine déjà excellente au niveau qualité/prix.
 ## connectiques
 - 4 prises USB pour connecter clavier, souris, clés USB, disques durs externes
-- port Ethernet 10/100 pour se raccorder au réseau. 
-**la prise Jack 3.5**
+- port Ethernet 10/100 pour se raccorder au réseau.
+  **la prise Jack 3.5**
 on va pouvoir récupérer le signal pour : 
 (pour le son) pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
 prise, car elle ne délivre pas de puissance c'est juste un signal.
