@@ -42,7 +42,6 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 - Gpio 40 broches qui vont nous permettent de connecter vers l’extérieur: des actionneurs, des relais , des LED et de 
   recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
 - derrière la mémoire système de 1.2ghz
-
 ## Architecture
 > Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
