@@ -49,7 +49,7 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > On peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
-### DSI: Connecteur DSI pour écran LCD embarqué
+## DSI: Connecteur DSI pour écran LCD embarqué
 > Exemple:  
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 ### CSI : Port CSI destiné à accueillir le câble en nappe d’une caméra 5 millions de pixels.
