@@ -3,14 +3,14 @@
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50">
 
 ***
-## Veille n°[26];
 ###  Définition :
 > un nano-ordinateur monocarte fourni nu et pouvant être connecté à un ensemble clavier/souris et un moniteur.
 ## Pourquoi le nom Raspberry Pi ?
 > Construit par plusieurs administrateurs  de la fondation. La partie “Raspberry”(Framboise)
-se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
-La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform. Langage qui est recommandé pour l’apprentissage et le développement.
-Mais aujourd’hui vous disposez d’une panoplie de langages.
+  se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
+  La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform.
+  Langage qui est recommandé pour l’apprentissage et le développement.
+  Mais aujourd’hui vous disposez d’une panoplie de langages.
 ## Amélioiorations (8)
 * **Model 1**
   * a
@@ -23,50 +23,51 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
   * A+
   * 3B
   * 3B+ 
-#### Le Raspberry Pi 3 B + et c'est avantage :
- >> est donc un très bon appareil pour son prix extrêmement faible de 35 $. Il peut parfaitement faire office d’ordinateur  
+#### Le Raspberry Pi 3 B + et c'est avantage 👍 
+> est donc un très bon appareil pour son prix extrêmement faible de 35 $. Il peut parfaitement faire office d’ordinateur  
  de bureau avec des fonctionnalités fiables malgré ses quelques limitations. Et même si cette évolution du Pi 3 B+ ne 
  constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement d’une machine déjà 
  excellente au niveau qualité/prix.
-## connectiques (suite)
->  4 prises usb pour connecter clavier, souris, clés usb,diques dur extèrenes
-> port ethernet 10/100 pour ce racorder au reseau 
-> **la prise jack 3.5**
+## connectiques
+>  4 prises USB pour connecter clavier, souris, clés USB, disques durs externes
+> port Ethernet 10/100 pour se raccorder au réseau 
+> **la prise Jack 3.5**
 > on va pouvoir récupérer le signal pour : 
-> (pour le son) pour alimenter des enceintes emplifier. 
-> (pas d'écouteur) des ecouteurs ne fonctionnerons pas sur cette prise car elle ne délivre pas de puissance c'est juste un signal.
-> (pour la video) analogique pour alimenter une encienne TV.
+> (pour le son) pour alimenter des enceintes amplifiées. 
+> (pas d'écouteur) des écouteurs ne fonctionneront pas sur cette prise, car elle ne délivre pas de puissance c'est juste un signal.
+> (pour la vidéo) analogique pour alimenter une ancienne TV.
 
-
-> le micro controleur et le Gpu qui est charger de l'affichage graphique on affiche du 1080p
-> le composant qui est charger de gérer les ports USB et le port ethernet
-> gpio 40 broches qui vont nous permettes de connecter des à l'extérieur des actionneurs, des relais ,des leds, et de recevoir des informations des boutons poussoirs des interrupteurs.
-> derriere la mémoir système de 1.2ghz
+> le micro contrôleur et le Gpu ce dernier qui est chargé de l’affichage graphique affiche du 1080p
+> le composant qui est chargé de gérer les ports USB et le port Ethernet
+> gpio 40 broches qui vont nous permettent de connecter des à l’extérieur des actionneurs, des relais ,des LED, et de recevoir des informations des boutons poussoirs des interrupteurs.
+> derrière la mémoire système de 1.2ghz
 ## Architecture
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
-> - sortie video dsi : (Display Serial Interface).C'est le format utilisé par les écrans plats des tablettes. 
+> - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
-> on peut ajouter un afficheur DSI en insérant un câble en nappe.
+> On peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
-### port GPIO permet d'interagir avec le monde réel,utilisé pour la domotique pour les cartes Arduino
+### port GPIO permet d’interagir avec le monde réel,utilisé pour la domotique pour les cartes Arduino
+
 ### DSI:
 #### Connecteur DSI pour écran LCD embarqué
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 > port CSI destiné à accueillir le câble en nappe d’une caméra.
-### CSI : 
-![cable CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg){ height="36px" width="36px"}
+### CSI 
+![câble CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
 ## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## architecture ARM
-> l'arcitecture ARM à été inventée à la fin des années 1980 par la société Acorn Computers.
+> l'architecture ARM a été inventée à la fin des années 1980 par la société Acorn Computers.
 > Elle est répandue dans l'univers des appareils nomades:de nombreux modèles de smartphones fonctionnent avec un processeur ARM.  
 > il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instruction Set Architecture) nommé ARM.
 ## autre architecture : 
 > En revanche puisque le Raspberry pi se base sur un jeu d’instruction-machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
 (jeu d’instruction)Machine réduite RISC
 La faible consommation électrique des circuits ARM leur donne un net avantage grâce à une alimentation de 5v, alimenté par Micro USB.
+
 > Détails :
 pas de radiateur, car la consommation du circuit rend ce genre de dissipateur de chaleur inutile
 même dans les périodes de forte charge du processeur.
@@ -75,7 +76,7 @@ linux, symbole même du logiciel libre.
 ### système exploitation.
 https://www.raspberrypi.org/downloads/
 ##  GPIO Définition :
-> Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
+> Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lue comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
 > on peut voir ces broches comme des prises de courant pour lesquels deux modes sont possibles:
 - input : le mode lecture
 - output : le mode écriture
@@ -83,12 +84,11 @@ https://www.raspberrypi.org/downloads/
 > Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
 Le GPIO : à quoi ça sert ?
 L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Les broches permettent ainsi au Raspberry-Pi d’avoir un accès au « monde extérieur ». Notamment en agissant en sortie depuis des LED, des afficheurs LCD, des capteurs, ou encore lire l’état d’un interrupteur (on/off).
-> -notez aussi que lorsque l'on developpe un programme,il y à deux façons de se référer aux GPIO:
+> -notez aussi que lorsque l'on développe un programme,il y à deux façons de se référer aux GPIO:
 1 la numérotation <<board>> qui correspond à l'emplacement physique
 2 la numérotation BCM qui correspond à la numérotation logique des GPIO telles qu'elles sont <<vues>> par le raspberry.  
 ## GPIO
 ![structure gpio](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/gpio.png)
-
 ## exemple de test led : 
 ![clignote led avec borad](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/testLedBord.jpg)
 ## Sortie GPIO: faire clignoter une Led
@@ -117,19 +117,18 @@ autrement dit les composants de la platine sont prévus pour fonctionner en 3,3v
 > alimentattion 5v comme les chargeur de smartphone à condition que l'alimentation délivre  au minimum 2a (a=ampere).
 > juste dèrière cette prise c'est l'alimentation en découpage qui va fournir les différentes tension pour le coeur du micro processeur et pur les différents éléments de la carte
 
-### systéme d'exploitation
-> sur le raspberry il n' y a pas de bios mais il y a un système d'exploitation (OS opérating system) il est distiné à gérer les ressources du raspberry pi, mémoire,stockage,la puissance de calcules de calcules du processeur.
-> la fondation raspberry pi à choisi DEBIAN pour annimé le rasberry pi et ce DEBIAN à été recompilé pour le rasberry sous le nom de RASPBIAN.
-> DEBIAN est très connu puisque c'est la base de Ubuntu et il faut savoir que DEBIAN est le système d'exploitation qui équipe tout les ordinateurs de la station spaciale ISS.  
-> il n'y a pas d'instalation comme sur un PC il s'agit s'implement de copier le système d'exploitation sur une carte SD et de faire demarrer le rasberry pi sur la carte SD.
+### système d'exploitation
+> Sur le raspberry il n' y a pas de bios, mais il y a un système d'exploitation (OS opérating system) il est destiné à gérer les ressources du raspberry pi, mémoire,stockage,la puissance de calcules de calcules du processeur.
+> la fondation raspberry pi à choisi DEBIAN pour animer le rasberry pi et ce DEBIAN a été recompilé pour le rasberry sous le nom de RASPBIAN.
+> DEBIAN est très connu puisque c'est la base d’Ubuntu et il faut savoir que DEBIAN est le système d'exploitation qui équipe tous les ordinateurs de la station spatiale ISS.  
+> il n'y a pas d'installation comme sur un PC il s'agit simplement de copier le système d'exploitation sur une carte SD et de faire démarrer le rasberry pi sur la carte SD.
 ### installation du système d'exploitation
 >- download un système d'exploitation 
->- ce n'est pas possible de copier directement le l'image sur la carte SD,comme c'est une image binaire il vous faudra un utilitaire W32 Disk Imager
+>- ce n'est pas possible de copier directement  l'image sur la carte SD, comme c'est une image binaire il vous faudra un utilitaire W32 Disk Imager.
 >- win32 Disk Imager 
->- les créateurs du raspberry pi on décidé d'iclure python dans la version Rasbian et ce language python est accèssible via une interface qui s'appelle idle python 2 et Python 3.
+>- les créateurs du raspberry pi on décidé d'inclure Python dans la version Rasbian et ce langage python est accessible via une interface qui s'appelle idle python 2 et Python 3.
 ### encore GPIO
-> pour les gens qui on des besoins de commande externe c'et la partie la plus importante puisque c'est l'ouverture du raspberry pi sur le monde extérieur 
->- details il y a un certains nombre de broches d'alimentation qui sont marqué alim 5v alim 3V ainsi que des masses qui sont répartit tout au long de ce GPIO,toutes les autres broches du GPIO sont utilisable comme entrée sortie même si elles ont une appelation spécial,elles sont utilisé soit pour faire du bus série,du bus spi,bus i2c, elles pouront etre utilisé pour fair de l'entrée sortie si on en a besoin seul 2 broches sont a l'eqaurt,
+> pour les gens qui ont des besoins de commande externe c'est la partie la plus importante puisque c'est l'ouverture du raspberry pi sur le monde extérieur 
+>- détails il y a un certain nombre de broches d'alimentation qui sont marquées alim 5v alim 3V ainsi que des masses qui sont répartit tout au long de ce GPIO,toutes les autres broches du GPIO sont utilisables comme entrée sortie même si elles ont une appellation spéciale,elles sont utilisées soit pour faire du bus série,du bus spi,bus i2c, elles pourront être utilisées pour faire de l'entrée sortie si on en a besoin seules 2 broches sont a l'eqaurt,
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50" alt="raspigif">
 ## suivant
-
