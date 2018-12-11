@@ -29,7 +29,7 @@ Mais aujourd’hui vous disposez d’une panoplie de langages.
  constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement d’une machine déjà 
  excellente au niveau qualité/prix.
 ## Architecture
-![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspi3bModel.jpg)
+![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie video dsi : (Display Serial Interface).C'est le format utilisé par les écrans plats des tablettes. 
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > on peut ajouter un afficheur DSI en insérant un câble en nappe.
