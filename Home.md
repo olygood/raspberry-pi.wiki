@@ -60,10 +60,16 @@ linux, symbole même du logiciel libre.
 https://www.raspberrypi.org/downloads/
 ##  GPIO Définition :
 > Les GPIO (pour General Purpose Input Output) sont des connecteurs sur votre carte qui permettent de parler directement au CPU. Pas de timing, pas de protocole : une tension sur le GPIO est lu comme un ‘1’ par  le CPU et un ‘1’ écrit dans le registre de commande met une tension sur le GPIO. Ces connexions sont donc parfaites pour bricoler des petits circuits électroniques.
+> on peut voir ces broches comme des prises de courant pour lesquels deux modes sont possibles:
+- input : le mode lecture
+- output : le mode écriture
 ## Le GPIO qu’est ce que c’est ?
 > Les ports GPIO (General Purpose Input/Output) soit entrée/sortie sont des ports qui sont très utilisés dans le monde des microcontrôleurs, en particulier dans le domaine de l’électronique embarquée. Selon la configuration, ces ports peuvent fonctionner aussi bien en entrée qu’en sortie.
 Le GPIO : à quoi ça sert ?
 L’interface GPIO permet une extension des fonctionnalités du Raspberry-Pi. Les broches permettent ainsi au Raspberry-Pi d’avoir un accès au « monde extérieur ». Notamment en agissant en sortie depuis des LED, des afficheurs LCD, des capteurs, ou encore lire l’état d’un interrupteur (on/off).
+> -notez aussi que lorsque l'on developpe un programme,il y à deux façons de se référer aux GPIO:
+1 la numérotation <<board>> qui correspond à l'emplacement physique
+2 la numérotation BCM qui correspond à la numérotation logique des GPIO telles qu'elles sont <<vues>> par le raspberry.  
 ## GPIO
 ![structure gpio](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/gpio.png)
 
