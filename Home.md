@@ -37,19 +37,18 @@
 (pour le son) pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
 prise, car elle ne délivre pas de puissance c'est juste un signal.  
 (pour la vidéo) pour alimenter une ancienne TV analogique.   
-- le micro processeur et le Gpu ce dernier qui est chargé de l’affichage graphique affiche du 1080p.  
+- le micro processeur et le Gpu ce dernier qui est chargé de l’affichage graphique, pour affiche du 1080p.  
 - le composant qui est chargé de gérer les ports USB et le port Ethernet
-- gpio 40 broches qui vont nous permettent de connecter vers l’extérieur des actionneurs, des relais ,des LED, et de 
-recevoir des informations des boutons poussoirs des interrupteurs.
-derrière la mémoire système de 1.2ghz
+- Gpio 40 broches qui vont nous permettent de connecter vers l’extérieur: des actionneurs, des relais , des LED et de 
+  recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
+- derrière la mémoire système de 1.2ghz
+
 ## Architecture
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
 > et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > On peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
-### port GPIO permet d’interagir avec le monde réel,utilisé pour la domotique pour les cartes Arduino
-
 ### DSI: Connecteur DSI pour écran LCD embarqué
 ![connecteur DSI](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/nappedsiscreen.jpg)
 ### CSI : Port CSI destiné à accueillir le câble en nappe d’une caméra 5 millions de pixels.
