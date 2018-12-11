@@ -1,6 +1,6 @@
 # RASPBERRY PI
 
-<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50">
+<img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50">  
 ## première partie
 ***
 ###  Définition :
