@@ -25,6 +25,7 @@
   * 3B+ 
 ![models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
 ## Le Raspberry Pi 3 B + (Décembre 2018).
+- **4 nouvelles broches :** Une nouvelle embase à 4 broches marquée "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées.
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 > C'est donc un très bon appareil pour son prix extrêmement faible de 35 $.
   Il peut parfaitement faire office d’ordinateur de bureau avec des fonctionnalités fiables
@@ -42,7 +43,6 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 - **le micro processeur et le Gpu** ce dernier qui est chargé de l’affichage graphique, pour afficher du 1080p.  
 - **le composant** qui est chargé de gérer les ports USB et le port Ethernet
 - **GPIO** 40 broches qui vont nous permettent de nous connecter vers l’extérieur avec : des actionneurs, des relais , des LED et de recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
-- **4 nouvelles broches :** Une nouvelle embase à 4 broches marquée "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées   
 - **Derrière:** le raspberry pi   
 - la mémoire système de 1.2ghz
 - et le connecteur de carte mini SD
