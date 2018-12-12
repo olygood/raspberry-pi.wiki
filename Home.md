@@ -23,7 +23,7 @@
   * A+
   * 3B
   * 3B+ 
-[models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
+![models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
 ## Le Raspberry Pi 3 B + (Décembre 2018).
 > C'est donc un très bon appareil pour son prix extrêmement faible de 35 $.
   Il peut parfaitement faire office d’ordinateur de bureau avec des fonctionnalités fiables
