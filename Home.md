@@ -79,7 +79,7 @@ il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instructi
 (jeu d’instruction)Machine réduite RISC
 > Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
 linux, symbole même du logiciel libre.
-#### Systeme d'exploitation : 
+#### Système d'exploitation : 
 > - le Rasberry pi est livré sans système ou programme intégré.
 > - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
 > plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
