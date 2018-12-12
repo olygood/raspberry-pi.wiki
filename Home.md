@@ -82,10 +82,7 @@ linux, symbole même du logiciel libre.
 #### Système d'exploitation : 
 > - le Rasberry pi est livré sans système ou programme intégré.
 > - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
-> plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
-> alimentattion 5v comme les chargeur de smartphone à condition que l'alimentation délivre  au minimum 2a (a=ampere).
-> juste dèrière cette prise c'est l'alimentation en découpage qui va fournir les différentes tension pour le coeur du micro processeur et pur les différents éléments de la carte
-
+> plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités.
 ### système exploitation.
 https://www.raspberrypi.org/downloads/
 
