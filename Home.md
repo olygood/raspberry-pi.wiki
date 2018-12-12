@@ -31,7 +31,7 @@
   malgré ses quelques limitations.Et même si cette évolution du Pi 3 B+ ne 
   constitue pas un grand pas en avant d’un point de vue technologique, cela reste le perfectionnement
   d’une machine déjà excellente au niveau qualité/prix.
-## connectiques
+## Connectiques
 - 4 prises USB pour connecter clavier, souris, clés USB, disques durs externes
 - port Ethernet 10/100 pour se raccorder au réseau  
 **la prise Jack 3.5 :**
@@ -44,7 +44,6 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 - Gpio 40 broches qui vont nous permettent de connecter vers l’extérieur: des actionneurs, des relais , des LED et de 
   recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
 - derrière la mémoire système de 1.2ghz
-## Architecture
 > Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
