@@ -25,6 +25,7 @@
   * 3B+ 
 ![models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
 ## Le Raspberry Pi 3 B + (Décembre 2018).
+![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 > C'est donc un très bon appareil pour son prix extrêmement faible de 35 $.
   Il peut parfaitement faire office d’ordinateur de bureau avec des fonctionnalités fiables
   malgré ses quelques limitations.Et même si cette évolution du Pi 3 B+ ne 
