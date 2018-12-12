@@ -39,11 +39,12 @@
 **pour le son :** pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
 prise, car elle ne délivre pas de puissance c'est juste un signal.  
 **pour la vidéo :** pour alimenter une ancienne TV analogique.   
-- le micro processeur et le Gpu ce dernier qui est chargé de l’affichage graphique, pour affiche du 1080p.  
-- le composant qui est chargé de gérer les ports USB et le port Ethernet
-- Gpio 40 broches qui vont nous permettent de connecter vers l’extérieur: des actionneurs, des relais , des LED et de 
-  recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
-- derrière la mémoire système de 1.2ghz
+- **le micro processeur et le Gpu** ce dernier qui est chargé de l’affichage graphique, pour afficher du 1080p.  
+- **le composant** qui est chargé de gérer les ports USB et le port Ethernet
+- **GPIO** 40 broches qui vont nous permettent de nous connecter vers l’extérieur avec : des actionneurs, des relais , des LED et de recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
+- **Derrière:** le raspberry pi   
+- la mémoire système de 1.2ghz
+- et le connecteur de carte mini SD
 > Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
