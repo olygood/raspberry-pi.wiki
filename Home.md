@@ -47,6 +47,10 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 - et le connecteur de carte mini SD
 > Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
+> - **Alimentation:** c'est un port micro usb de 5v qui fonctionne avec le chargeur de votre smartphone si celui-ci  
+>  délivre au minimum 2 Ampère  
+  **Dèriere le port Usb :** l'alimentation en découpage qui va fournir les différentes tension pour le micro processeur  
+et pour les différents éléments de la carte. 
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
 > et des smartphones.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > On peut ajouter un afficheur DSI en insérant un câble en nappe.
