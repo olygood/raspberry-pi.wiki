@@ -48,7 +48,7 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 > Raspberry pi : 
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
-> et smartphone.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
+> et des smartphones.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
 > On peut ajouter un afficheur DSI en insérant un câble en nappe.
 > - L’ interface CSI ( camera Serial Interface ) il définit une interface entre une caméra et un processeur hôte.
 ## DSI: Connecteur DSI pour écran LCD embarqué
