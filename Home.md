@@ -61,10 +61,12 @@ et pour les différents éléments de la carte.
 ## CSI : Port CSI destiné à accueillir le câble en nappe d’une caméra 5 millions de pixels.
 > Exemple:
 ![câble CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
+### NEWS :
+> - **4 nouvelles broches :** POE: Une nouvelle embase à 4 broches marquée "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées.Cela permet à un seul câble de fournir une connexion de données et une alimentation électrique à des périphériques tels que des points d'accès sans fil , des caméras IP et des téléphones VoIP .
+![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
 de type SoC (System-on Chip) tout le système sur un seul circuit, cela signifie que les composants du système (unité centrale, coprocesseur graphique, matériel audio et vidéo) sont réunis dans un seul composant.
-![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## architecture ARM
 > l'architecture ARM a été inventée à la fin des années 1980 par la société Acorn Computers.
 Elle est répandue dans l'univers des appareils nomades:de nombreux modèles de smartphones fonctionnent avec un processeur ARM.
