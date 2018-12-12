@@ -11,8 +11,8 @@
   La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform.
   Langage qui est recommandé pour l’apprentissage et le développement.
   Mais aujourd’hui vous disposez d’une panoplie de langages.
-## Amélioiorations (8)
-* **Model 1**
+## Amélioiorations et modèles :
+* **Model 1** 
   * a
   * 1a+
   * 1B
@@ -23,6 +23,7 @@
   * A+
   * 3B
   * 3B+ 
+[models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
 ## Le Raspberry Pi 3 B + (Décembre 2018).
 > C'est donc un très bon appareil pour son prix extrêmement faible de 35 $.
   Il peut parfaitement faire office d’ordinateur de bureau avec des fonctionnalités fiables
