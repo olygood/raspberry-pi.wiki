@@ -25,7 +25,7 @@
   * 3B+ 
 ![models raspberry pi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/modelsRaspberryPi.jpg)
 ## Le Raspberry Pi 3 B + (Décembre 2018).
-### NEWS:
+### NEWS :
 - **4 nouvelles broches :** POE: Une nouvelle embase à 4 broches marquée "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées.Cela permet à un seul câble de fournir une connexion de données et une alimentation électrique à des périphériques tels que des points d'accès sans fil , des caméras IP et des téléphones VoIP .
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 > C'est donc un très bon appareil pour son prix extrêmement faible de 35 $.
