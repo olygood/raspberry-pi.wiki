@@ -36,9 +36,9 @@
 - port Ethernet 10/100/1000 pour se raccorder au réseau    
 - **la prise Jack 3.5 :**
   on va pouvoir récupérer le signal pour :   
-(pour le son) pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
+**(pour le son)** pour alimenter des enceintes amplifiées.(pas d'écouteur) des écouteurs ne fonctionneront pas sur cette 
 prise, car elle ne délivre pas de puissance c'est juste un signal.  
-(pour la vidéo) pour alimenter une ancienne TV analogique.   
+**(pour la vidéo)** pour alimenter une ancienne TV analogique.   
 - le micro processeur et le Gpu ce dernier qui est chargé de l’affichage graphique, pour affiche du 1080p.  
 - le composant qui est chargé de gérer les ports USB et le port Ethernet
 - Gpio 40 broches qui vont nous permettent de connecter vers l’extérieur: des actionneurs, des relais , des LED et de 
