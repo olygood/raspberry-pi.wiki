@@ -77,9 +77,15 @@ il se distingue en utilisant un autre jeu d’instruction-machine(ISA, instructi
 ## Pourquoi je vous parle d'ARM (autre architecture) : 
 > Puisque le Raspberry pi se base sur un jeu d’instruction-machine différente, les programmes ne sont pas compatibles avec ceux des PC bureau et portable qui ciblent l’architecture x86 (intel , Amd)
 (jeu d’instruction)Machine réduite RISC
-
-Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
+> Le raspberry pi a été conçu dès le départ pour faire fonctionner un système d’exploitation
 linux, symbole même du logiciel libre.
+#### Systeme d'exploitation : 
+> - le Rasberry pi est livré sans système ou programme intégré.
+> - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
+> plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
+> alimentattion 5v comme les chargeur de smartphone à condition que l'alimentation délivre  au minimum 2a (a=ampere).
+> juste dèrière cette prise c'est l'alimentation en découpage qui va fournir les différentes tension pour le coeur du micro processeur et pur les différents éléments de la carte
+
 ### système exploitation.
 https://www.raspberrypi.org/downloads/
 
@@ -120,13 +126,6 @@ autrement dit les composants de la platine sont prévus pour fonctionner en 3,3v
    * ça devient un  .img donc une image.
 3. insérer la micro sd dans un lecteur de carte  
 4. ensuite avec le logiciel "win32 disk imager" donnez le chemin du .img clicquez sur écrire 
-#### Systeme d'exploitation
-> - le Rasberry pi est livré sans système ou programme intégré.
-> - ce sera à vous d'installer toute la partie logicielle en fonction de ce que vous voulez faire de votre machine: **ordinateur d'appoint**,**media center**,**nas**, etc.
-> plusieurs distribution : mais Raspbian est la distribution qui tire pleinements parti de ses capacités 
-> alimentattion 5v comme les chargeur de smartphone à condition que l'alimentation délivre  au minimum 2a (a=ampere).
-> juste dèrière cette prise c'est l'alimentation en découpage qui va fournir les différentes tension pour le coeur du micro processeur et pur les différents éléments de la carte
-
 ### système d'exploitation
 > Sur le raspberry il n' y a pas de bios, mais il y a un système d'exploitation (OS opérating system) il est destiné à gérer les ressources du raspberry pi, mémoire,stockage,la puissance de calcules de calcules du processeur.
 > la fondation raspberry pi à choisi DEBIAN pour animer le rasberry pi et ce DEBIAN a été recompilé pour le rasberry sous le nom de RASPBIAN.
