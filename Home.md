@@ -1,17 +1,16 @@
 # RASPBERRY PI
 
 <img src="https://github.com/olygood/imagesWeb/blob/master/Gif/raspigif.gif" width="50" height="50">  
-
 #  première partie
 ###  Définition :
 > un nano-ordinateur monocarte fourni nu et pouvant être connecté à un ensemble clavier/souris et un moniteur.
 ## Pourquoi le nom Raspberry Pi ?
 > Construit par plusieurs administrateurs  de la fondation. La partie “Raspberry”(Framboise)
-  se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
+ se plie à une longue tradition consistant à choisir un nom de fruit pour un ordinateur.
   La partie Pi provient du langage “Python”devant être le langage de programmation unique de la platform.
   Langage qui est recommandé pour l’apprentissage et le développement.
-  Mais aujourd’hui vous disposez d’une panoplie de langages.
-## Amélioiorations et modèles :
+  Mais aujourd’hui , vous disposez d’une panoplie de langages.
+## Améliorations et Modèles :
 * **Model 1** 
   * a
   * 1a+
@@ -41,7 +40,7 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 **pour la vidéo :** pour alimenter une ancienne TV analogique.   
 - **le micro processeur et le Gpu** ce dernier qui est chargé de l’affichage graphique, pour afficher du 1080p.  
 - **le composant** qui est chargé de gérer les ports USB et le port Ethernet
-- **GPIO** 40 broches qui vont nous permettent de nous connecter vers l’extérieur avec : des actionneurs, des relais , des LED et de recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagire avec le monde extèrne  
+- **GPIO** 40 broches qui vont nous permettre de nous connecter vers l’extérieur avec : des actionneurs, des relais , des LED et de recevoir des informations des boutons poussoirs des interrupteurs et donc d'interagir avec le monde externe  
 - **Derrière:** le raspberry pi   
 - la mémoire système de 1.2ghz
 - et le connecteur de carte mini SD
@@ -49,7 +48,7 @@ prise, car elle ne délivre pas de puissance c'est juste un signal.
 ![architectureRaspi](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiArchi2.jpg)
 > - **Alimentation:** c'est un port micro usb de 5v qui fonctionne avec le chargeur de votre smartphone si celui-ci  
 >  délivre au minimum 2 Ampère  
-  **Dèriere le port Usb :** l'alimentation en découpage qui va fournir les différentes tension pour le micro processeur  
+  **Dèriere le port Usb :** l'alimentation en découpage qui va fournir les différentes tensions pour le micro processeur  
 et pour les différents éléments de la carte. 
 > - sortie vidéo dsi : (Display Serial Interface).C’est le format utilisé par les écrans plats des tablettes. 
 > et des smartphones.Ils sont en général utiles pour créer des systèmes embarqués compacts par les ingénieurs.
@@ -62,7 +61,7 @@ et pour les différents éléments de la carte.
 > Exemple:
 ![câble CSI avec camera](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/cameraEsi.jpg)
 ### NEWS :
-> - **4 nouvelles broches :** POE: Une nouvelle embase à 4 broches marquée "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées.Cela permet à un seul câble de fournir une connexion de données et une alimentation électrique à des périphériques tels que des points d'accès sans fil , des caméras IP et des téléphones VoIP .
+> - **4 nouvelles broches :** POE: Une nouvelle embase à 4 broches marquées "PoE"= Power-over-Ethernet (PoE) est un terme utilisé pour décrire à la fois les systèmes standardisés et ad-hoc qui transmettent de l'énergie et des données via le câblage par paires torsadées.Cela permet à un seul câble de fournir une connexion de données et une alimentation électrique à des périphériques tels que des points d'accès sans fil , des caméras IP et des téléphones VoIP .
 ![processeur broadc](https://github.com/olygood/imagesWeb/blob/master/raspberryPi/raspiProcesseur.jpg)
 ## Concept: 
 > Le processeur qui anime le système Rasberry pi est un processeur multimédia Broadcom
